@@ -1,0 +1,157 @@
+%-------------------------
+% Resume in Latex
+% Author : Gennadii Chursov
+% Customized for RTL Design Engineer Role by ChatGPT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Hemanth Mallikharjuna S} \\ \vspace{1pt}
+    \small \textit{VLSI / RTL Design Engineer | PG-Diploma in VLSI Design} \\
+    +91 7095232561 $|$ \href{mailto:hmallikharjuna@gmail.com}{\underline{hmallikharjuna@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/hemanth-mallikharjuna-75467519a}{\underline{LinkedIn}} $|$
+    \href{https://github.com/hmallikharjuna}{\underline{GitHub}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section*{Summary}
+Aspiring \textbf{RTL Design Engineer} with strong fundamentals in digital electronics, RTL coding, and ASIC/FPGA design flow. Proficient in \textbf{Verilog} and \textbf{SystemVerilog(HDL)} with practical experience in SoC protocols (\textbf{AXI4-Lite}, \textbf{APB}, \textbf{SPI}). Skilled in waveform debugging, functional simulation, and timing analysis using \textbf{QuestaSim} and \textbf{Vivado}. Committed to designing efficient, low-power, and high-performance digital systems through robust RTL implementation and teamwork across verification and synthesis domains.
+
+%-----------CORE COMPETENCIES-----------
+\section{Core Competencies}
+RTL Coding • Functional Simulation • FSM Design • Timing and Clocking Concepts • Debugging using Waveforms • Lint and Synthesis Awareness • Clock Domain Crossing (CDC) • Digital Logic Design • Low Power & Area Optimization
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{HDL Languages:} Verilog, SystemVerilog(HDL) \\
+    \textbf{Tools:} QuestaSim, ModelSim, Xilinx Vivado, Microwind, DSCH \\
+    \textbf{Design Concepts:} RTL Design, FSM Design, STA, CDC, Linting, Synthesis Awareness \\
+    \textbf{SoC Protocols:} AXI4-Lite, APB, SPI \\
+    \textbf{Programming:} C \\
+    \textbf{Operating Systems:} Linux, Windows
+  }}
+\end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{AXI4-Lite Interface (RTL Design \& Verification)} $|$ \emph{Verilog, SystemVerilog, Digital Design}}{{ \href{https://github.com/hmallikharjuna/axi-4lite-interface}{\textbf{Github}}}}
+    \resumeItemListStart
+      \resumeItem{Designed and implemented a parameterized AXI4-Lite interface with master and slave modules for efficient data transfer.}
+      \resumeItem{Developed FSM-based handshaking logic ensuring protocol compliance and error handling.}
+      \resumeItem{Verified functionality using SystemVerilog testbench; achieved complete functional and code coverage in QuestaSim.}
+      \resumeItem{Performed waveform debugging and timing validation to ensure robust, reliable operation.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{APB Protocol Implementation (RTL Design)} $|$ \emph{Verilog, SystemVerilog, Digital Design}}{{ \href{https://github.com/hmallikharjuna/apb-rtl}{\textbf{Github}}}}
+    \resumeItemListStart
+      \resumeItem{Implemented a parameterized APB interface with FSM-based control for idle, setup, and access phases.}
+      \resumeItem{Developed address decoding and memory interfacing logic for accurate peripheral communication.}
+      \resumeItem{Verified functionality through simulation and waveform analysis, ensuring correct timing and protocol behavior.}
+      \resumeItem{Optimized design for low power and area efficiency.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------RELEVANT COURSEWORK-----------
+\section{Relevant Coursework}
+Digital Logic Design, CMOS Design, HDL Programming, FPGA/ASIC Design Flow, Computer Architecture, Static Timing Analysis (STA), VLSI Design
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {CDAC ACTS}{Pune, India}
+      {PG-Diploma in VLSI Design (\textbf{73\%})}{}
+  \resumeSubHeadingListEnd
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Andhra University College of Engineering}{Visakhapatnam, India}
+      {B.Tech in Electronics and Communication Engineering (\textbf{71\%})}{2019 -- 2023}
+  \resumeSubHeadingListEnd
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Matrix Junior College}{Guntur, India}
+      {Intermediate (MPC) (\textbf{81\%})}{2017 -- 2019}
+  \resumeSubHeadingListEnd
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Holy Family EM School}{Sattenapalli, India}
+      {SSC (\textbf{93\%})}{2016 -- 2017}
+  \resumeSubHeadingListEnd
+
+\end{document}
